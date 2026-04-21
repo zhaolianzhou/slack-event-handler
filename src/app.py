@@ -21,6 +21,7 @@ slack_app = App(
 
 @slack_app.event("app_mention")
 def on_app_mention(event, say, logger):
+    logger.info(event)
     user = event.get("user", "unknown")
     say(f"Hello <@{user}>")
 
