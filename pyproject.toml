@@ -1,0 +1,21 @@
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+
+[tool.poetry]
+name = "slack-event-handler"
+version = "0.1.0"
+description = ""
+packages = [
+    { include = "src"}
+]
+authors = ["zhaolianzhou <zhaolianzhou92@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.13"
+fastapi = ">=0.136.0,<0.137.0"
+uvicorn = ">=0.45.0,<0.46.0"
+slack-bolt = ">=1.28.0,<2.0.0"
+
